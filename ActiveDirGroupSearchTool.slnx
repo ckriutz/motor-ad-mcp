@@ -1,0 +1,10 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/ActiveDirGroupSearch.Api/ActiveDirGroupSearch.Api.csproj" />
+    <Project Path="src/ActiveDirGroupSearch.Core/ActiveDirGroupSearch.Core.csproj" />
+    <Project Path="src/ActiveDirGroupSearch.Mcp/ActiveDirGroupSearch.Mcp.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/ActiveDirGroupSearch.Tests/ActiveDirGroupSearch.Tests.csproj" />
+  </Folder>
+</Solution>

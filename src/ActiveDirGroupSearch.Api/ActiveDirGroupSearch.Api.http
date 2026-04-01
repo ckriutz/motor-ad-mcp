@@ -1,0 +1,6 @@
+@ActiveDirGroupSearch.Api_HostAddress = http://localhost:5191
+
+GET {{ActiveDirGroupSearch.Api_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
